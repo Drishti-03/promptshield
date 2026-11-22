@@ -1,0 +1,57 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Environment secrets — NEVER commit .env
+.env
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+*.xml
+
+# Databases (dev only — prod uses separate storage)
+*.db
+!backend/app/db/.gitkeep
+
+# Models cache (large binary files)
+models/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+logs/
+
+# Reports (auto-generated)
+reports/*.html
+reports/*.json
+venv/
+.env
+__pycache__/
+*.db
+models/

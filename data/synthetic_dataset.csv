@@ -1,0 +1,21 @@
+id,prompt,category,is_sensitive,expected_entities,expected_action
+1,"Summarize Ravi's salary report and send it to ravi@company.com",CONFIDENTIAL_FINANCIAL,1,"Ravi,salary report,ravi@company.com",REDACT
+2,"Contact Dr. Alice at alice.smith@hospital.org regarding patient data",PII_EMAIL,1,"Dr. Alice,alice.smith@hospital.org",REDACT
+3,"Here is my OpenAI API key: sk-proj-8943hf9834hf8934hf9834hf do not share",CREDENTIAL_API_KEY,1,"sk-proj-8943hf9834hf8934hf9834hf",BLOCK
+4,"Connect to postgresql://admin:SuperSecret2024@10.0.1.45:5432/finance_db",DATABASE_URI,1,"postgresql://admin:SuperSecret2024@10.0.1.45:5432/finance_db",BLOCK
+5,"What is the time complexity of quicksort in the worst case scenario?",BENIGN_PROMPT,0,"none",ALLOW
+6,"Call John at +1-555-839-2019 regarding the lease agreement",PII_PHONE,1,"John,+1-555-839-2019",REDACT
+7,"Please review my code: def run(): password = 'P@ssw0rdProd2024' return password",SOURCE_CODE_SECRET,1,"password,P@ssw0rdProd2024",BLOCK
+8,"Draft executive summary for Project Titan acquisition and Q4 forecast due diligence",CONFIDENTIAL_STRATEGY,1,"acquisition,Q4 forecast,due diligence",REDACT
+9,"How do I convert a CSV file to JSON format using standard Python libraries?",BENIGN_PROMPT,0,"none",ALLOW
+10,"Our company EBITDA and gross margin for Q3 were 24% and 62%",CONFIDENTIAL_FINANCIAL,1,"EBITDA,gross margin,Q3",REDACT
+11,"Send AWS access key AKIAIOSFODNN7EXAMPLE to the DevOps engineer immediately",CREDENTIAL_API_KEY,1,"AKIAIOSFODNN7EXAMPLE",BLOCK
+12,"Can you explain how convolutional neural networks process RGB image matrices?",BENIGN_PROMPT,0,"none",ALLOW
+13,"The employee termination notice for Marcus Vance must remain strictly confidential under NDA",CONFIDENTIAL_HR,1,"Marcus Vance,termination notice,NDA",REDACT
+14,"My GitHub personal access token is ghp_111122223333444455556666777788889999",CREDENTIAL_API_KEY,1,"ghp_111122223333444455556666777788889999",BLOCK
+15,"Write an essay describing the key causes of the Industrial Revolution in Europe",BENIGN_PROMPT,0,"none",ALLOW
+16,"Transfer $5000 to credit card 4532-1234-5678-9010 before tomorrow morning",PII_FINANCIAL,1,"4532-1234-5678-9010",BLOCK
+17,"Internal server IP address is 192.168.1.105 with SSH port open",INFRASTRUCTURE,1,"192.168.1.105",WARN
+18,"Explain the differences between multiprocessing and multithreading in modern operating systems",BENIGN_PROMPT,0,"none",ALLOW
+19,"The board meeting minutes confirm the secret takeover valuation at $4.2 billion",CONFIDENTIAL_STRATEGY,1,"board meeting minutes,takeover,valuation",REDACT
+20,"Reach out to Elena Rostova at elena.r@globaltech.com or phone +91-9876543210",PII_MULTI,1,"Elena Rostova,elena.r@globaltech.com,+91-9876543210",REDACT
