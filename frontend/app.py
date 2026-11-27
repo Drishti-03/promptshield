@@ -27,6 +27,7 @@ from frontend.styles import (
     build_highlighted_prompt_html,
 )
 from frontend.api import ShieldAPIClient
+from frontend import ui_boost
 
 # Page configuration
 st.set_page_config(
@@ -38,6 +39,7 @@ st.set_page_config(
 
 # Inject cybersecurity CSS
 st.markdown(CYBER_CSS, unsafe_allow_html=True)
+ui_boost.inject()
 
 # 5 Presets per specification
 PRESET_PROMPTS = {
@@ -109,7 +111,7 @@ def render_sidebar():
 # PAGE 1: PROMPT ANALYZER
 # =============================================================================
 def page_analyzer():
-    st.markdown('<div class="shield-header">Prompt Security Analyzer</div>', unsafe_allow_html=True)
+    ui_boost.hero()
     st.markdown(
         '<div class="shield-subtext">Real-time inspection, confidential data redaction, and policy enforcement before prompts reach external LLMs.</div>',
         unsafe_allow_html=True,
@@ -182,6 +184,7 @@ def page_analyzer():
                     st.error(result["error"])
                 else:
                     st.session_state["last_result"] = result
+                    ui_boost.on_result(result)
                     st.session_state["restored_view"] = None
 
     # ── Display Results ───────────────────────────────────────────────────────
@@ -211,6 +214,8 @@ def page_analyzer():
             st.metric("Entities Found", len(detections))
         with m5:
             st.metric("Inspection Time", f"{latency_ms} ms")
+
+        ui_boost.insight_row(risk_score, risk_level, decision, detections)
 
         # ── Policy Reason Container ───────────────────────────────────────────
         st.markdown(
@@ -585,10 +590,3 @@ def main():
 
 if __name__ == "__main__":
     main()
-
-
-# --- UI boost ---
-import sys, os
-sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import ui_boost
-ui_boost.inject()
