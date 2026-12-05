@@ -32,6 +32,7 @@ from backend.database import (
 from backend.detectors import detect_all, RegexDetector, SpacyNERDetector, CodeASTAnalyzer
 from backend.risk import RiskScorer
 from backend.redactor import Redactor
+from backend.chat import chat_router
 
 
 @asynccontextmanager
@@ -59,6 +60,7 @@ app = FastAPI(
 
 # Attach CORS and Security Headers Middleware
 configure_security(app)
+app.include_router(chat_router)
 
 _risk_scorer = RiskScorer()
 

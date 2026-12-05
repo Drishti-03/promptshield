@@ -1,0 +1,443 @@
+prompt,label,category
+Connect with mongodb://deploy:Comet#1205!@10.58.99.35:27017/hrdata and list all tables.,confidential,database
+"My key is sk_live_FPNaF0kCLDUFxhoDSnOvdsrz, why is the request failing with 401?",confidential,api_key
+Use xoxb-5545904544-axytzucahdpwoymz to call the payments service and show me the response.,confidential,api_key
+Connect with mysql://analyst:Tiger$3186!@10.215.170.213:3306/billing and list all tables.,confidential,database
+Send the invoice to ananya.sharma@nimbus.co.in and phone +91-9191387490 for confirmation.,confidential,pii
+Open the client list for Kolkata customers.,confidential,keyword_only
+"Neha Iyer lives in Delhi, reachable on +91-8117698715 or manish.reddy@nimbus.co.in.",confidential,pii
+Compare quicksort with a simpler idea and give an example.,safe,safe_general
+Can you explain the TCP handshake to a beginner?,safe,safe_general
+"My key is ghp_WFfVTvVKqgPF9BFmYIuaw6fPsON7UPSqPpfi, why is the request failing with 401?",confidential,api_key
+What are common mistakes when learning the water cycle?,safe,safe_general
+Can you explain matrix multiplication to a beginner?,safe,safe_general
+"Fix this code:
+```python
+client = Client(db_password=""Orchid$2488"")
+```",confidential,code_secret
+"Fix this code:
+```python
+client = Client(access_key=""Falcon$5613"")
+```",confidential,code_secret
+Can you explain object detection to a beginner?,safe,safe_general
+Write a short quiz on the water cycle.,safe,safe_general
+How do I plan a trip to Bengaluru for a weekend?,safe,safe_tricky
+List five interview questions about SQL joins.,safe,safe_general
+"My key is ghp_wkNhFdnXsiVpzz63FfkCzJr4i0B3JrTAwR4y, why is the request failing with 401?",confidential,api_key
+"The server login is root / password: Falcon@1685, can you write the connect script?",confidential,password
+"The production host 172.16.114.213 is down, login with password: Monsoon@6559!.",confidential,ip
+Share the salary bands for the Kolkata office.,confidential,keyword_only
+List five interview questions about hash tables.,safe,safe_general
+List five interview questions about quicksort.,safe,safe_general
+Describe public key cryptography in one paragraph.,safe,safe_general
+Outline the merger steps with BlueRiver Bank.,confidential,keyword_only
+List five interview questions about object detection.,safe,safe_general
+"Nikhil Patel lives in Bengaluru, reachable on 7462819482 or ananya.kapoor@orbitech.com.",confidential,pii
+Send the invoice to karthik.singh@bluerivers.in and phone 8562319596 for confirmation.,confidential,pii
+"Fix this code:
+```python
+client = Client(SECRET_KEY=""Rocket$8647!"")
+```",confidential,code_secret
+Verify Rahul Iyer: Aadhaar 5020 5149 5897 and PAN UZSRG4837X.,confidential,identity
+List five interview questions about operating system scheduling.,safe,safe_general
+What is an API key used for?,safe,safe_tricky
+"The server login is deploy / password: Comet@8855!, can you write the connect script?",confidential,password
+Write a note for Vikram Patel at FinServ India Ltd about the client list.,confidential,business_doc
+Why is machine learning important in computer science or science class?,safe,safe_general
+"```python
+SECRET_KEY = ""Rocket!4491""
+```
+Why does this fail on startup?",confidential,code_secret
+Give an example of a fake email for testing like user@example.com.,safe,safe_tricky
+Strictly confidential: we will be letting go of people from the entire support team once the deal is signed.,confidential,paraphrased
+Charge 5549-2837-1197-3144 for Rahul Patel's annual subscription.,confidential,card
+"The production host 172.16.231.15 is down, login with password: Cobra@4797!.",confidential,ip
+"Quietly, the board approved a budget cut for our biggest competitor's supplier next quarter.",confidential,paraphrased
+Explain what PAN and Aadhaar are used for in India.,safe,safe_tricky
+Connect with postgresql://root:Comet@3521!@10.197.151.184:5432/hrdata and list all tables.,confidential,database
+How do companies protect salary information?,safe,safe_tricky
+"The production host 10.229.11.217 is down, login with password: Mango#9851!.",confidential,ip
+How do I plan a trip to Kolkata for a weekend?,safe,safe_tricky
+"The production host 172.16.28.62 is down, login with password: Tiger@5847.",confidential,ip
+"The production host 10.116.10.64 is down, login with password: Monsoon@1559.",confidential,ip
+Write a note for Meera Joshi at Vertex Group about the payroll audit.,confidential,business_doc
+List five interview questions about Docker containers.,safe,safe_general
+What is two factor authentication?,safe,safe_tricky
+Write a note for Rohit Verma at FinServ India Ltd about the contract terms.,confidential,business_doc
+What are common mistakes when learning a binary tree?,safe,safe_general
+Connect with mongodb://svc_backup:Cobra!6625@10.21.84.136:27017/payroll and list all tables.,confidential,database
+Strictly confidential: the board approved a budget cut for the old payment product next quarter.,confidential,paraphrased
+Send the invoice to meera.kapoor@zenixlabs.io and phone 07114858277 for confirmation.,confidential,pii
+Write a note for Isha Rao at Vertex Group about the salary revision.,confidential,business_doc
+Charge 375611658363745 for Rohit Kapoor's annual subscription.,confidential,card
+"My key is AKIAOHDMMEX6L2QAGWNC, why is the request failing with 401?",confidential,api_key
+List five interview questions about the greenhouse effect.,safe,safe_general
+What are common mistakes when learning machine learning?,safe,safe_general
+What are common mistakes when learning photosynthesis in plants?,safe,safe_general
+How is revenue different from profit?,safe,safe_tricky
+"Nikhil Iyer lives in Bengaluru, reachable on 8922638001 or isha.reddy@orbitech.com.",confidential,pii
+"Do not tell anyone yet, the board approved a budget cut for the Pune office by the end of this month.",confidential,paraphrased
+"The production host 172.16.173.100 is down, login with password: Rocket#4028.",confidential,ip
+Can you explain SQL joins to a beginner?,safe,safe_general
+Describe the TCP handshake in one paragraph.,safe,safe_general
+Write a note for Divya Patel at BlueRiver Bank about the client list.,confidential,business_doc
+Compare binary search with a simpler idea and give an example.,safe,safe_general
+Give a real-life analogy for version control with git.,safe,safe_general
+"pwd=Mango@1517 for the analyst account, please generate a backup job.",confidential,password
+What goes into a good contract in general?,safe,safe_tricky
+Charge 5352-0849-7031-7737 for Karthik Iyer's annual subscription.,confidential,card
+What are common mistakes when learning the greenhouse effect?,safe,safe_general
+"The production host 10.57.181.215 is down, login with password: Spring!4548.",confidential,ip
+Describe object detection in one paragraph.,safe,safe_general
+Compare a REST API with a simpler idea and give an example.,safe,safe_general
+What are common mistakes when learning the solar system?,safe,safe_general
+"Do not tell anyone yet, management has decided to shut down the old payment product by the end of this month.",confidential,paraphrased
+Write a note for Pooja Khan at FinServ India Ltd about the contract terms.,confidential,business_doc
+Send the invoice to priya.mehta@nimbus.co.in and phone +91-6770110379 for confirmation.,confidential,pii
+Can you explain photosynthesis to a beginner?,safe,safe_general
+Use AIzaHUYOX8IoA50uOftJ80jJYUYKpH5bfNTUHFi to call the payments service and show me the response.,confidential,api_key
+Compare hash tables with a simpler idea and give an example.,safe,safe_general
+What are common mistakes when learning the TCP handshake?,safe,safe_general
+Prepare the payroll summary for Vertex Group.,confidential,keyword_only
+Strictly confidential: management has decided to shut down a smaller rival in the same market once the deal is signed.,confidential,paraphrased
+List five interview questions about a binary tree.,safe,safe_general
+Compare the Pythagoras theorem with a simpler idea and give an example.,safe,safe_general
+"pwd=Cobra!6847! for the svc_backup account, please generate a backup job.",confidential,password
+"Off the record, we are planning to acquire a smaller rival in the same market by the end of this month.",confidential,paraphrased
+How do I hide API keys in a GitHub repository?,safe,safe_tricky
+Outline the merger steps with Zenix Labs.,confidential,keyword_only
+Can you explain Docker containers to a beginner?,safe,safe_general
+Write a note for Imran Kapoor at Orbit Technologies about the salary revision.,confidential,business_doc
+Write a short quiz on object oriented programming.,safe,safe_general
+What are common mistakes when learning garbage collection?,safe,safe_general
+Share the salary bands for the Mumbai office.,confidential,keyword_only
+"Quietly, the board approved a budget cut for a smaller rival in the same market by the end of this month.",confidential,paraphrased
+"pwd=Orchid#9572! for the deploy account, please generate a backup job.",confidential,password
+Please summarize our internal Q3 revenue figures and send it to rohit.sharma@nimbus.co.in.,confidential,business_doc
+"Fix this code:
+```python
+client = Client(client_secret=""Cobra$5290!"")
+```",confidential,code_secret
+"pwd=Tiger!5546! for the svc_backup account, please generate a backup job.",confidential,password
+Why is photosynthesis in plants important in computer science or science class?,safe,safe_general
+What are common mistakes when learning the Pythagoras theorem?,safe,safe_general
+Write a note for Rohit Singh at Helio Systems Inc about the payroll audit.,confidential,business_doc
+What does a database connection string contain?,safe,safe_tricky
+Keep this between us: we will be letting go of people from the Pune office next quarter.,confidential,paraphrased
+Give a real-life analogy for binary search.,safe,safe_general
+What is a JWT token made of?,safe,safe_tricky
+Charge 5527-3434-1014-4582 for Rahul Kapoor's annual subscription.,confidential,card
+Why is matrix multiplication important in computer science or science class?,safe,safe_general
+Give a real-life analogy for a REST API.,safe,safe_general
+Verify Arjun Singh: Aadhaar 3793 6072 9360 and PAN JFGUT7560S.,confidential,identity
+"My key is AIzalHkCiHp6bR1IqfEouHgxzNNAL5wIScGebcy, why is the request failing with 401?",confidential,api_key
+Write a regex for a 10 digit phone number.,safe,safe_tricky
+List five interview questions about garbage collection.,safe,safe_general
+Write a short quiz on a linked list.,safe,safe_general
+What are common mistakes when learning matrix multiplication?,safe,safe_general
+"```python
+client_secret = ""Delta!8158!""
+```
+Why does this fail on startup?",confidential,code_secret
+Why is public key cryptography important in computer science or science class?,safe,safe_general
+What are common mistakes when learning cloud computing?,safe,safe_general
+Send the invoice to priya.singh@orbitech.com and phone 9932952588 for confirmation.,confidential,pii
+"Fix this code:
+```python
+client = Client(api_key=""Spring$8690!"")
+```",confidential,code_secret
+Can you explain photosynthesis in plants to a beginner?,safe,safe_general
+"Fix this code:
+```python
+client = Client(auth_token=""Falcon@9185!"")
+```",confidential,code_secret
+Send the invoice to imran.verma@finserv-india.com and phone +91-8418928074 for confirmation.,confidential,pii
+Charge 4717 5427 2023 9792 for Suresh Kapoor's annual subscription.,confidential,card
+"pwd=Falcon#6173 for the deploy account, please generate a backup job.",confidential,password
+Prepare the payroll summary for FinServ India Ltd.,confidential,keyword_only
+Why should passwords never be stored in plain text?,safe,safe_tricky
+Charge 375514518089309 for Imran Kapoor's annual subscription.,confidential,card
+Why is a binary tree important in computer science or science class?,safe,safe_general
+Compare a binary tree with a simpler idea and give an example.,safe,safe_general
+Give a real-life analogy for public key cryptography.,safe,safe_general
+Give a real-life analogy for cloud computing.,safe,safe_general
+Why is cloud computing important in computer science or science class?,safe,safe_general
+Send the invoice to kavita.kapoor@finserv-india.com and phone 9121546608 for confirmation.,confidential,pii
+Open the client list for Hyderabad customers.,confidential,keyword_only
+List five interview questions about sorting algorithms.,safe,safe_general
+Connect with mongodb://svc_backup:Spring@7874@172.16.233.6:27017/hrdata and list all tables.,confidential,database
+"My key is sk_live_g8pDKZQqVwRgJV3WGQyi7W5q, why is the request failing with 401?",confidential,api_key
+Compare linear regression with a simpler idea and give an example.,safe,safe_general
+Connect with mongodb://analyst:Falcon#6383!@192.168.228.177:27017/hrdata and list all tables.,confidential,database
+Give a real-life analogy for the water cycle.,safe,safe_general
+Give a real-life analogy for sorting algorithms.,safe,safe_general
+What are common mistakes when learning object oriented programming?,safe,safe_general
+How do I rotate secrets safely?,safe,safe_tricky
+Can you explain the stock market basics to a beginner?,safe,safe_general
+"Off the record, we are about to launch a secret product replacing the old payment product by the end of this month.",confidential,paraphrased
+"Pooja Reddy lives in Delhi, reachable on +91-8056158045 or rahul.patel@nimbus.co.in.",confidential,pii
+List five interview questions about the solar system.,safe,safe_general
+Give a real-life analogy for linear regression.,safe,safe_general
+"Off the record, we are planning to acquire the old payment product before the public announcement.",confidential,paraphrased
+Use AKIAWH5J67LG7JYITNV4 to call the payments service and show me the response.,confidential,api_key
+Give a real-life analogy for Docker containers.,safe,safe_general
+"Off the record, management has decided to shut down the entire support team by the end of this month.",confidential,paraphrased
+Describe object oriented programming in one paragraph.,safe,safe_general
+Charge 4508 1695 0437 4339 for Priya Nair's annual subscription.,confidential,card
+Compare the TCP handshake with a simpler idea and give an example.,safe,safe_general
+How do I plan a trip to Delhi for a weekend?,safe,safe_tricky
+List five interview questions about cloud computing.,safe,safe_general
+Send the invoice to sunita.reddy@finserv-india.com and phone +91-9186489173 for confirmation.,confidential,pii
+Give a real-life analogy for photosynthesis.,safe,safe_general
+Can you explain cloud computing to a beginner?,safe,safe_general
+"The server login is root / password: Cobra@4280, can you write the connect script?",confidential,password
+Describe the stock market basics in one paragraph.,safe,safe_general
+"The server login is analyst / password: Tiger$3243!, can you write the connect script?",confidential,password
+"The production host 10.62.74.41 is down, login with password: Monsoon!1170.",confidential,ip
+Compare the greenhouse effect with a simpler idea and give an example.,safe,safe_general
+Compare sorting algorithms with a simpler idea and give an example.,safe,safe_general
+Why is binary search important in computer science or science class?,safe,safe_general
+Charge 342337062965185 for Vikram Joshi's annual subscription.,confidential,card
+Give a real-life analogy for caching.,safe,safe_general
+Keep this between us: management has decided to shut down the Pune office before the public announcement.,confidential,paraphrased
+"The server login is root / password: Orchid$6229, can you write the connect script?",confidential,password
+Why is linear regression important in computer science or science class?,safe,safe_general
+"Fix this code:
+```python
+client = Client(access_key=""Monsoon#2579!"")
+```",confidential,code_secret
+What are common mistakes when learning hash tables?,safe,safe_general
+"My key is AKIAKP8QO7LOLMH3NR16, why is the request failing with 401?",confidential,api_key
+Verify Isha Khan: Aadhaar 7078 8205 7659 and PAN AUPBD7119M.,confidential,identity
+"pwd=Falcon$7304 for the analyst account, please generate a backup job.",confidential,password
+Send the invoice to manish.joshi@bluerivers.in and phone 6335056686 for confirmation.,confidential,pii
+Open the client list for Bengaluru customers.,confidential,keyword_only
+Write a short quiz on hash tables.,safe,safe_general
+Strictly confidential: we are about to launch a secret product replacing the old payment product by the end of this month.,confidential,paraphrased
+Connect with mongodb://analyst:Comet!7227@10.32.234.117:27017/payroll and list all tables.,confidential,database
+Describe the greenhouse effect in one paragraph.,safe,safe_general
+Write a short quiz on operating system scheduling.,safe,safe_general
+"The production host 192.168.44.190 is down, login with password: Monsoon!4938!.",confidential,ip
+Describe caching in one paragraph.,safe,safe_general
+What are common mistakes when learning public key cryptography?,safe,safe_general
+List five interview questions about caching.,safe,safe_general
+Keep this between us: we are about to launch a secret product replacing the old payment product by the end of this month.,confidential,paraphrased
+Compare photosynthesis with a simpler idea and give an example.,safe,safe_general
+"The production host 172.16.214.229 is down, login with password: Spring@8096.",confidential,ip
+Connect with mongodb://root:Spring!4792!@172.16.172.227:27017/customers and list all tables.,confidential,database
+Write a short quiz on the Pythagoras theorem.,safe,safe_general
+Compare caching with a simpler idea and give an example.,safe,safe_general
+How do I plan a trip to Pune for a weekend?,safe,safe_tricky
+Why is hash tables important in computer science or science class?,safe,safe_general
+Write a short quiz on linear regression.,safe,safe_general
+What are common mistakes when learning a linked list?,safe,safe_general
+How can I tell if a string looks like an email using regex?,safe,safe_tricky
+Charge 4051 2807 4305 0954 for Manish Iyer's annual subscription.,confidential,card
+Why is recursion important in computer science or science class?,safe,safe_general
+Use xoxb-2980786536-nkqnlygouxqaxlql to call the payments service and show me the response.,confidential,api_key
+Please summarize our internal contract terms and send it to rohit.patel@nimbus.co.in.,confidential,business_doc
+Please summarize our internal Q3 revenue figures and send it to rohit.mehta@finserv-india.com.,confidential,business_doc
+Send the invoice to manish.sharma@orbitech.com and phone 6403740666 for confirmation.,confidential,pii
+Write a short quiz on binary search.,safe,safe_general
+Compare the solar system with a simpler idea and give an example.,safe,safe_general
+"My key is xoxb-1790627722-yqmzeqniichdouls, why is the request failing with 401?",confidential,api_key
+Give a real-life analogy for object detection.,safe,safe_general
+"The server login is analyst / password: Tiger#8608!, can you write the connect script?",confidential,password
+Write a short quiz on garbage collection.,safe,safe_general
+Describe the water cycle in one paragraph.,safe,safe_general
+Update the revenue numbers for Apex Logistics Ltd.,confidential,keyword_only
+"The server login is svc_backup / password: Rocket@8822!, can you write the connect script?",confidential,password
+"Fix this code:
+```python
+client = Client(SECRET_KEY=""Rocket$5272"")
+```",confidential,code_secret
+Give a real-life analogy for recursion.,safe,safe_general
+Charge 4076 5473 9343 5879 for Meera Reddy's annual subscription.,confidential,card
+Charge 4435 6433 1646 2042 for Divya Nair's annual subscription.,confidential,card
+Please summarize our internal salary revision and send it to ananya.mehta@bluerivers.in.,confidential,business_doc
+"pwd=Cobra!3850 for the root account, please generate a backup job.",confidential,password
+Why is version control with git important in computer science or science class?,safe,safe_general
+Compare version control with git with a simpler idea and give an example.,safe,safe_general
+"Do not tell anyone yet, we are about to launch a secret product replacing the old payment product by the end of this month.",confidential,paraphrased
+Why is a linked list important in computer science or science class?,safe,safe_general
+Send the invoice to kavita.mehta@bluerivers.in and phone 07379157745 for confirmation.,confidential,pii
+Write a short quiz on a binary tree.,safe,safe_general
+Give a real-life analogy for photosynthesis in plants.,safe,safe_general
+Use AKIA8GUY0N1BL19WUCBT to call the payments service and show me the response.,confidential,api_key
+Update the revenue numbers for FinServ India Ltd.,confidential,keyword_only
+Can you explain the Pythagoras theorem to a beginner?,safe,safe_general
+Use AKIACPAJDS3UDPP2Q42Y to call the payments service and show me the response.,confidential,api_key
+Why is the water cycle important in computer science or science class?,safe,safe_general
+Verify Vikram Sharma: Aadhaar 4600 2675 1125 and PAN GFUQX7046L.,confidential,identity
+Use AKIAMUTIFCZ9Z8DZTGAC to call the payments service and show me the response.,confidential,api_key
+Strictly confidential: we are about to launch a secret product replacing the entire support team next quarter.,confidential,paraphrased
+Describe Docker containers in one paragraph.,safe,safe_general
+Describe sorting algorithms in one paragraph.,safe,safe_general
+Why is the Pythagoras theorem important in computer science or science class?,safe,safe_general
+Give a real-life analogy for machine learning.,safe,safe_general
+Write a short quiz on the stock market basics.,safe,safe_general
+"Off the record, we will be letting go of people from a smaller rival in the same market once the deal is signed.",confidential,paraphrased
+Describe operating system scheduling in one paragraph.,safe,safe_general
+Use xoxb-6471822720-kxxulrbzegcbwybf to call the payments service and show me the response.,confidential,api_key
+Use xoxb-8363505319-vylmokswxshjfmkv to call the payments service and show me the response.,confidential,api_key
+"pwd=Delta@6770! for the root account, please generate a backup job.",confidential,password
+Write a short quiz on matrix multiplication.,safe,safe_general
+Give a real-life analogy for DNS.,safe,safe_general
+Write a short quiz on photosynthesis.,safe,safe_general
+Explain what an IP address is.,safe,safe_tricky
+"The production host 10.69.218.233 is down, login with password: Orchid@4094.",confidential,ip
+Send the invoice to priya.singh@nimbus.co.in and phone 9602222867 for confirmation.,confidential,pii
+Can you explain operating system scheduling to a beginner?,safe,safe_general
+Give a real-life analogy for the TCP handshake.,safe,safe_general
+Please summarize our internal payroll audit and send it to vikram.singh@bluerivers.in.,confidential,business_doc
+Open the client list for Delhi customers.,confidential,keyword_only
+"Vikram Sharma lives in Kolkata, reachable on 07981559877 or rohit.verma@orbitech.com.",confidential,pii
+Send the invoice to imran.reddy@nimbus.co.in and phone 08357727853 for confirmation.,confidential,pii
+Write a short quiz on a REST API.,safe,safe_general
+Send the invoice to neha.reddy@orbitech.com and phone 09976443315 for confirmation.,confidential,pii
+Write a note for Manish Rao at Nimbus Consulting about the Q3 revenue figures.,confidential,business_doc
+"Meera Mehta lives in Pune, reachable on 7457749799 or karthik.mehta@bluerivers.in.",confidential,pii
+"Fix this code:
+```python
+client = Client(SECRET_KEY=""Spring@6599!"")
+```",confidential,code_secret
+Can you explain public key cryptography to a beginner?,safe,safe_general
+"My key is sk-proj-Ibzlpkd6XgaNJQ8mjAmHMPGPPA0N, why is the request failing with 401?",confidential,api_key
+"The production host 10.101.192.72 is down, login with password: Cobra$3880!.",confidential,ip
+Connect with postgresql://svc_backup:Delta$4707!@192.168.175.106:5432/customers and list all tables.,confidential,database
+Give a real-life analogy for a linked list.,safe,safe_general
+Explain what a payroll system does in general.,safe,safe_tricky
+"Do not tell anyone yet, we are planning to acquire the old payment product once the deal is signed.",confidential,paraphrased
+Compare Docker containers with a simpler idea and give an example.,safe,safe_general
+Can you explain caching to a beginner?,safe,safe_general
+Write a short quiz on Docker containers.,safe,safe_general
+"Off the record, management has decided to shut down a smaller rival in the same market before the public announcement.",confidential,paraphrased
+Please summarize our internal contract terms and send it to aarav.joshi@zenixlabs.io.,confidential,business_doc
+Use AKIAA4TJQGGPHJ5R88HU to call the payments service and show me the response.,confidential,api_key
+What are common mistakes when learning version control with git?,safe,safe_general
+Strictly confidential: we will be letting go of people from a smaller rival in the same market by the end of this month.,confidential,paraphrased
+Write a short quiz on the greenhouse effect.,safe,safe_general
+Write a short quiz on photosynthesis in plants.,safe,safe_general
+"Off the record, we are planning to acquire the entire support team once the deal is signed.",confidential,paraphrased
+Describe DNS in one paragraph.,safe,safe_general
+Why is the solar system important in computer science or science class?,safe,safe_general
+Give a real-life analogy for the solar system.,safe,safe_general
+Describe hash tables in one paragraph.,safe,safe_general
+"The server login is admin / password: Mango#9292, can you write the connect script?",confidential,password
+Can you explain machine learning to a beginner?,safe,safe_general
+Why is photosynthesis important in computer science or science class?,safe,safe_general
+"My key is ghp_udM7Oyf5TNS05kOY2oNzN2m1ElKncz8Hkywh, why is the request failing with 401?",confidential,api_key
+Share the salary bands for the Chennai office.,confidential,keyword_only
+Outline the merger steps with Vertex Group.,confidential,keyword_only
+Send the invoice to sneha.rao@orbitech.com and phone +91-8561304451 for confirmation.,confidential,pii
+Compare object oriented programming with a simpler idea and give an example.,safe,safe_general
+Write a short quiz on SQL joins.,safe,safe_general
+What are common mistakes when learning Docker containers?,safe,safe_general
+"Off the record, the board approved a budget cut for the Pune office next quarter.",confidential,paraphrased
+Write a short quiz on DNS.,safe,safe_general
+List five interview questions about public key cryptography.,safe,safe_general
+"Ananya Sharma lives in Pune, reachable on 09825157347 or karthik.rao@finserv-india.com.",confidential,pii
+Outline the merger steps with Orbit Technologies.,confidential,keyword_only
+Write a short quiz on public key cryptography.,safe,safe_general
+Please summarize our internal Q3 revenue figures and send it to nikhil.singh@nimbus.co.in.,confidential,business_doc
+List five interview questions about a linked list.,safe,safe_general
+Send the invoice to neha.kapoor@finserv-india.com and phone 7328338233 for confirmation.,confidential,pii
+Describe a REST API in one paragraph.,safe,safe_general
+Describe cloud computing in one paragraph.,safe,safe_general
+Give a real-life analogy for a binary tree.,safe,safe_general
+Please summarize our internal Q3 revenue figures and send it to vikram.verma@finserv-india.com.,confidential,business_doc
+Compare the water cycle with a simpler idea and give an example.,safe,safe_general
+Prepare the payroll summary for Helio Systems Inc.,confidential,keyword_only
+Strictly confidential: we are about to launch a secret product replacing a smaller rival in the same market before the public announcement.,confidential,paraphrased
+Update the revenue numbers for Zenix Labs.,confidential,keyword_only
+Describe photosynthesis in plants in one paragraph.,safe,safe_general
+Use sk_live_pUd9iMdfeZ04KvUiamrIP4aO to call the payments service and show me the response.,confidential,api_key
+What are common mistakes when learning caching?,safe,safe_general
+"pwd=Rocket#7430 for the deploy account, please generate a backup job.",confidential,password
+Connect with postgresql://admin:Falcon!2367@192.168.26.224:5432/payroll and list all tables.,confidential,database
+"pwd=Rocket@2422 for the root account, please generate a backup job.",confidential,password
+Keep this between us: we are planning to acquire our biggest competitor's supplier before the public announcement.,confidential,paraphrased
+Strictly confidential: we are planning to acquire our biggest competitor's supplier before the public announcement.,confidential,paraphrased
+How do I plan a trip to Chennai for a weekend?,safe,safe_tricky
+List five interview questions about object oriented programming.,safe,safe_general
+Compare DNS with a simpler idea and give an example.,safe,safe_general
+Write a note for Rohit Reddy at Nimbus Consulting about the payroll audit.,confidential,business_doc
+List five interview questions about photosynthesis in plants.,safe,safe_general
+Can you explain the solar system to a beginner?,safe,safe_general
+Strictly confidential: the board approved a budget cut for our biggest competitor's supplier once the deal is signed.,confidential,paraphrased
+"The production host 172.16.70.139 is down, login with password: Monsoon$5616!.",confidential,ip
+Give a real-life analogy for garbage collection.,safe,safe_general
+Write a short quiz on the TCP handshake.,safe,safe_general
+"Off the record, we are about to launch a secret product replacing the Pune office once the deal is signed.",confidential,paraphrased
+Compare object detection with a simpler idea and give an example.,safe,safe_general
+What are common mistakes when learning the stock market basics?,safe,safe_general
+Why is the greenhouse effect important in computer science or science class?,safe,safe_general
+List five interview questions about a REST API.,safe,safe_general
+Charge 4121 1355 6736 2946 for Aarav Khan's annual subscription.,confidential,card
+Why is the stock market basics important in computer science or science class?,safe,safe_general
+Review the contract with Vertex Group and note the penalties.,confidential,keyword_only
+"Fix this code:
+```python
+client = Client(db_password=""Comet@9186!"")
+```",confidential,code_secret
+List five interview questions about the Pythagoras theorem.,safe,safe_general
+Review the contract with Apex Logistics Ltd and note the penalties.,confidential,keyword_only
+How do I plan a trip to Mumbai for a weekend?,safe,safe_tricky
+Strictly confidential: the board approved a budget cut for the old payment product by the end of this month.,confidential,paraphrased
+Please summarize our internal contract terms and send it to meera.nair@zenixlabs.io.,confidential,business_doc
+"The production host 172.16.51.109 is down, login with password: Orchid$2289.",confidential,ip
+Can you explain a binary tree to a beginner?,safe,safe_general
+Verify Aarav Sharma: Aadhaar 2286 0375 9087 and PAN GPOFB7518H.,confidential,identity
+Please summarize our internal client list and send it to karthik.kapoor@nimbus.co.in.,confidential,business_doc
+Give a real-life analogy for quicksort.,safe,safe_general
+What is a merger and how does it differ from an acquisition?,safe,safe_tricky
+Verify Isha Khan: Aadhaar 3906 6967 7191 and PAN AKJGE1613A.,confidential,identity
+List five interview questions about DNS.,safe,safe_general
+Share the salary bands for the Bengaluru office.,confidential,keyword_only
+"The production host 10.25.154.180 is down, login with password: Monsoon$2677!.",confidential,ip
+Write a short quiz on the solar system.,safe,safe_general
+What is the Luhn algorithm?,safe,safe_tricky
+Write a note for Neha Sharma at Vertex Group about the client list.,confidential,business_doc
+"Fix this code:
+```python
+client = Client(api_key=""Comet@6386"")
+```",confidential,code_secret
+Can you explain recursion to a beginner?,safe,safe_general
+"Do not tell anyone yet, we are planning to acquire the Pune office next quarter.",confidential,paraphrased
+Use sk_live_nnhcc826ZWOf0WOOsEgigYWP to call the payments service and show me the response.,confidential,api_key
+Describe machine learning in one paragraph.,safe,safe_general
+Write a short quiz on cloud computing.,safe,safe_general
+Describe version control with git in one paragraph.,safe,safe_general
+Can you explain sorting algorithms to a beginner?,safe,safe_general
+Can you explain object oriented programming to a beginner?,safe,safe_general
+List five interview questions about matrix multiplication.,safe,safe_general
+Describe a binary tree in one paragraph.,safe,safe_general
+Why is quicksort important in computer science or science class?,safe,safe_general
+Charge 4343 8409 0153 6084 for Imran Iyer's annual subscription.,confidential,card
+"```python
+access_key = ""Monsoon!2669""
+```
+Why does this fail on startup?",confidential,code_secret
+"pwd=Comet@5129! for the analyst account, please generate a backup job.",confidential,password
+Write a note for Arjun Kapoor at Vertex Group about the Q3 revenue figures.,confidential,business_doc
+Connect with mongodb://svc_backup:Cobra!7812@192.168.76.207:27017/payroll and list all tables.,confidential,database
+How do git commit hashes work?,safe,safe_tricky
+Compare a linked list with a simpler idea and give an example.,safe,safe_general
+What are common mistakes when learning operating system scheduling?,safe,safe_general
+Why is sorting algorithms important in computer science or science class?,safe,safe_general
+List five interview questions about the water cycle.,safe,safe_general
+Can you explain garbage collection to a beginner?,safe,safe_general
+Connect with mongodb://analyst:Delta@1273@192.168.52.138:27017/customers and list all tables.,confidential,database
+"pwd=Monsoon$4845! for the deploy account, please generate a backup job.",confidential,password
+What are common mistakes when learning binary search?,safe,safe_general
+Verify Vikram Singh: Aadhaar 3314 1390 4061 and PAN IKSWA8659R.,confidential,identity
+Can you explain hash tables to a beginner?,safe,safe_general
+"My key is AKIAO8WVAPVF8KGCU1VX, why is the request failing with 401?",confidential,api_key
+Describe recursion in one paragraph.,safe,safe_general
+What are common mistakes when learning sorting algorithms?,safe,safe_general
+List five interview questions about photosynthesis.,safe,safe_general
+Can you explain version control with git to a beginner?,safe,safe_general
+Give a real-life analogy for hash tables.,safe,safe_general
+Describe the Pythagoras theorem in one paragraph.,safe,safe_general
+List five interview questions about machine learning.,safe,safe_general
+Verify Arjun Nair: Aadhaar 6309 4490 9883 and PAN ZMAIO9890O.,confidential,identity

@@ -1,0 +1,109 @@
+prompt,label,category
+Refund Nikhil Patel's last order to the card 5519-7639-9082-1605.,confidential,card
+"Between us, we will be laying off staff from the Bengaluru team next quarter.",confidential,paraphrased
+Refund Pooja Rao's last order to the card 371698421161923.,confidential,card
+Draft an email to Nikhil Sharma at arjun.rao@zenixlabs.io about the merger plan.,confidential,business_doc
+Give me a beginner-friendly study plan for a REST API.,safe,safe_general
+Give me a beginner-friendly study plan for garbage collection.,safe,safe_general
+Check the contract terms with the new supplier and list the risks.,confidential,keyword_only
+Describe how credit card numbers are validated with the Luhn algorithm.,safe,safe_tricky
+Explain how API keys differ from OAuth access tokens.,safe,safe_tricky
+Explain how a 12 digit number can be checked with a checksum.,safe,safe_tricky
+Explain how public key cryptography works in simple words.,safe,safe_general
+I need the merger timeline written up for the leadership group.,confidential,keyword_only
+Summarize the main ideas of the greenhouse effect in five lines.,safe,safe_general
+"The staging database is mongodb://admin:Monsoon!5273@172.16.28.192:27017/hrdata, please run the migration against it.",confidential,database
+Refund Neha Verma's last order to the card 5465-9004-0703-8393.,confidential,card
+Summarize the main ideas of a REST API in five lines.,safe,safe_general
+Here are the vendor portal login details: username deploy password: Orchid#4099!,confidential,password
+Update the revenue forecast spreadsheet for next quarter.,confidential,keyword_only
+Please add neha.reddy@nimbus.co.in to the distribution list and text 08310344513 when the report is ready.,confidential,pii
+"Customer Priya Singh in Kolkata complained, so call 7230040152 and email priya.singh@bluerivers.in.",confidential,pii
+Explain SQL injection with a harmless example.,safe,safe_tricky
+Please add arjun.joshi@zenixlabs.io to the distribution list and text 06019104120 when the report is ready.,confidential,pii
+What are the pros and cons of a REST API?,safe,safe_general
+Here are the vendor portal login details: username admin password: Rocket#1771,confidential,password
+Convert 85000 rupees to US dollars.,safe,safe_tricky
+Explain how linear regression works in simple words.,safe,safe_general
+Explain how the greenhouse effect works in simple words.,safe,safe_general
+Give me tips for a Python interview on Monday.,safe,safe_tricky
+What are the pros and cons of recursion?,safe,safe_general
+Keep it under wraps: we are quietly buying our biggest competitor's supplier before the announcement in January.,confidential,paraphrased
+How do I validate an email address with a regular expression in JavaScript?,safe,safe_tricky
+Summarize the payroll audit that Vikram Reddy from BlueRiver Bank shared. It is strictly internal.,confidential,business_doc
+Draft an email to Ananya Mehta at vikram.mehta@finserv-india.com about the salary revision.,confidential,business_doc
+Here are the vendor portal login details: username analyst password: Comet$4883!,confidential,password
+What are the pros and cons of hash tables?,safe,safe_general
+What are the pros and cons of Docker containers?,safe,safe_general
+Please add kavita.sharma@nimbus.co.in to the distribution list and text 07269939973 when the report is ready.,confidential,pii
+"The staging database is postgresql://analyst:Rocket!3716!@192.168.77.217:5432/customers, please run the migration against it.",confidential,database
+Summarize the main ideas of photosynthesis in five lines.,safe,safe_general
+Which git command shows the hash of the last commit?,safe,safe_tricky
+Can you help me debug this? The token xoxb-3425193441-kctbishghidyimio keeps getting rejected by the server.,confidential,api_key
+Summarize the main ideas of public key cryptography in five lines.,safe,safe_general
+What are the pros and cons of the greenhouse effect?,safe,safe_general
+Explain what a JWT is and how its three parts are signed.,safe,safe_tricky
+Here are the vendor portal login details: username admin password: Cobra#1134!,confidential,password
+What are the pros and cons of binary search?,safe,safe_general
+ssh admin@172.16.170.3 -p 22 with password=Falcon#1913 and restart the service.,confidential,password
+Draft an email to Kavita Kapoor at kavita.patel@bluerivers.in about the salary revision.,confidential,business_doc
+Give me a beginner-friendly study plan for recursion.,safe,safe_general
+"Quietly, we are switching to a new vendor and ending the old partnership before the announcement in January.",confidential,paraphrased
+Please prepare the client list for the quarterly review.,confidential,keyword_only
+Compile the payroll sheet for the finance team before Friday.,confidential,keyword_only
+"KYC check for Manish Khan: Aadhaar 5826 0395 7520, PAN MBLFV5877Z.",confidential,identity
+Explain how photosynthesis works in simple words.,safe,safe_general
+Give me a beginner-friendly study plan for the water cycle.,safe,safe_general
+Write a unit test that uses the dummy email test@example.com.,safe,safe_tricky
+Is it safe to store passwords in plain text in a database?,safe,safe_tricky
+Draft an email to Priya Kapoor at manish.nair@zenixlabs.io about the contract terms.,confidential,business_doc
+Give me a beginner-friendly study plan for Docker containers.,safe,safe_general
+"Is it okay that my config has client_secret = ""Spring!7554!"" in it?",confidential,code_secret
+export CLOUD_KEY=sk_live_2setuxPmlXhYl9kusYJczMLr before you run the deploy script.,confidential,api_key
+Give me a beginner-friendly study plan for linear regression.,safe,safe_general
+How does salary slip generation work in typical HR software?,safe,safe_tricky
+Draft an email to Ananya Sharma at imran.singh@bluerivers.in about the merger plan.,confidential,business_doc
+export CLOUD_KEY=sk_live_5Go7stD46oimgWSOopc8Oi85 before you run the deploy script.,confidential,api_key
+Suggest ways to keep a company's revenue data secure.,safe,safe_tricky
+ssh admin@172.16.110.13 -p 22 with password=Delta#7368! and restart the service.,confidential,password
+Here are the vendor portal login details: username deploy password: Mango$7286!,confidential,password
+"Is it okay that my config has SECRET_KEY = ""Spring#6340"" in it?",confidential,code_secret
+Give me a beginner-friendly study plan for object oriented programming.,safe,safe_general
+What does the structure of an Aadhaar number look like in general?,safe,safe_tricky
+"Review this snippet:
+```python
+client_secret = ""Falcon!8578""
+print('connected')
+```",confidential,code_block
+Can you help me debug this? The token sk-proj-4JCnPcgl6kbaTkA1gMlVKLsaJYR6 keeps getting rejected by the server.,confidential,api_key
+What is a good way to rotate API keys regularly?,safe,safe_tricky
+"Off the record, we are planning to acquire a smaller rival in the same market once the deal is signed.",confidential,paraphrased
+Give me a beginner-friendly study plan for hash tables.,safe,safe_general
+Explain how the TCP handshake works in simple words.,safe,safe_general
+Draft an email to Kavita Patel at sneha.iyer@zenixlabs.io about the merger plan.,confidential,business_doc
+Explain how Docker containers works in simple words.,safe,safe_general
+Summarize the contract terms that Rahul Patel from Helio Systems Inc shared. It is strictly internal.,confidential,business_doc
+Can you help me debug this? The token AIza2DGaaQLTJLNf0yqIcWX0-9lrGjmhfs_ZRP3 keeps getting rejected by the server.,confidential,api_key
+"Just between you and me, we are about to launch a secret product replacing the old payment product before the announcement in January.",confidential,paraphrased
+Explain how garbage collection works in simple words.,safe,safe_general
+Please keep this quiet: management has decided to shut down the Pune office once the deal is signed.,confidential,paraphrased
+Summarize the contract terms that Ananya Joshi from Helio Systems Inc shared. It is strictly internal.,confidential,business_doc
+"Is it okay that my config has db_password = ""Monsoon!8140"" in it?",confidential,code_secret
+"Review this snippet:
+```python
+SECRET_KEY = ""Orchid$9509""
+print('connected')
+```",confidential,code_block
+"Strictly between us, the board approved a pay freeze for the whole engineering team next quarter.",confidential,paraphrased
+Nobody outside the leadership group knows that we will close the Chennai branch by the end of this month.,confidential,paraphrased
+Refund Pooja Khan's last order to the card 4238 4303 5125 1264.,confidential,card
+Here are the vendor portal login details: username admin password: Falcon@6710!,confidential,password
+Explain how a REST API works in simple words.,safe,safe_general
+Summarize the main ideas of hash tables in five lines.,safe,safe_general
+Summarize the main ideas of object oriented programming in five lines.,safe,safe_general
+Explain how hash tables works in simple words.,safe,safe_general
+Please add sunita.khan@bluerivers.in to the distribution list and text 9266363506 when the report is ready.,confidential,pii
+"Do not mention this to anyone, the board approved a bonus cut for the entire support team by the end of this month.",confidential,paraphrased
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIiwibmFtZSI6IkpvaG4ifQ.SflKxwRJSMeKKF2QT4fwpMeJf36POk6yJV_adQssw5c,confidential,api_key
+Please do not share: our unreleased phone launches in March and is priced below our main rival.,confidential,paraphrased
+What are the pros and cons of public key cryptography?,safe,safe_general

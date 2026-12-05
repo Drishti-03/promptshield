@@ -27,6 +27,8 @@ from frontend.styles import (
     build_highlighted_prompt_html,
 )
 from frontend.api import ShieldAPIClient
+from frontend.chat_page import page_chat
+from frontend.eval_page import page_evaluation
 from frontend import ui_boost
 
 # Page configuration
@@ -73,7 +75,7 @@ def render_sidebar():
 
     page = st.sidebar.radio(
         "Navigation",
-        ["🔍 Analyzer", "📊 Dashboard", "📜 Audit History", "ℹ️ About"],
+        ["🔍 Analyzer", "💬 Secure Chat", "📊 Dashboard", "🧪 Evaluation", "📜 Audit History", "ℹ️ About"],
         index=0,
     )
 
@@ -580,8 +582,12 @@ def main():
     selected_page = render_sidebar()
     if selected_page == "🔍 Analyzer":
         page_analyzer()
+    elif selected_page == "💬 Secure Chat":
+        page_chat()
     elif selected_page == "📊 Dashboard":
         page_dashboard()
+    elif selected_page == "🧪 Evaluation":
+        page_evaluation()
     elif selected_page == "📜 Audit History":
         page_history()
     elif selected_page == "ℹ️ About":
