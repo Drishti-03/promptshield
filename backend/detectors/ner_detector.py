@@ -12,6 +12,13 @@ from typing import List, Dict, Any, Optional
 from backend.detectors.regex_detector import DetectionFinding
 from backend.config import config
 
+# Technical terms spaCy often mislabels as organisations or people. They are not sensitive.
+TECH_TERMS = {
+    "oauth", "jwt", "aadhaar", "tcp", "udp", "ip", "api", "http", "https", "sql", "nosql", "json", "xml",
+    "dns", "ssh", "ssl", "tls", "rest", "docker", "kubernetes", "linux", "git", "github", "html", "css",
+    "javascript", "java", "aws", "hr", "us", "usa", "rupee", "rupees", "dollar", "dollars",
+}
+
 # Context patterns for person names (especially lowercase names missed by spaCy)
 NAME_CONTEXT_PATTERNS = [
     # "salary of X", "compensation of X", "records of X"
@@ -34,7 +41,7 @@ class SpacyNERDetector:
     def __init__(self, model_name: str = "en_core_web_sm"):
         self.model_name = model_name
         self.nlp = None
-        self.excluded_words = config.EXCLUDED_NAME_WORDS
+        self.excluded_words = set(config.EXCLUDED_NAME_WORDS) | TECH_TERMS
         self.confidential_keywords = config.CONFIDENTIAL_KEYWORDS
         self._load_model()
 

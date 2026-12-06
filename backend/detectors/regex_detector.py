@@ -20,6 +20,17 @@ GIT_HASH_PATTERN = re.compile(r"\b[0-9a-fA-F]{40}\b|\b[0-9a-fA-F]{64}\b")
 UUID_PATTERN = re.compile(r"\b[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}\b")
 PLAIN_NUMBER_PATTERN = re.compile(r"^\d+$")
 
+# Reserved documentation/test domains (RFC 2606): emails here are examples, not real people
+RESERVED_EMAIL_DOMAINS = {"example.com", "example.org", "example.net"}
+RESERVED_EMAIL_SUFFIXES = (".test", ".invalid", ".example", ".localhost")
+
+# name = "value" written inside normal text (the AST layer only parses real code)
+ASSIGNED_SECRET_PATTERN = re.compile(
+    r"\b[A-Za-z0-9_]*(?:password|passwd|pwd|secret|token|api_?key|access_?key|private_?key)"
+    r"[A-Za-z0-9_]*\s*[:=]\s*([\"'])([^\"'\n]{3,80})\1",
+    re.IGNORECASE,
+)
+
 
 class DetectionFinding:
     """
@@ -214,6 +225,8 @@ class RegexDetector:
         # 5. Passwords
         for match in self.password_pattern.finditer(text):
             pw_val = match.group(1)
+            if pw_val.endswith("(") or pw_val.lower() in ("input", "getpass"):
+                continue  # password = input(...) is reading a password, not a hardcoded one
             findings.append(
                 DetectionFinding(
                     type="PASSWORD",
@@ -222,6 +235,24 @@ class RegexDetector:
                     end=match.end(1),
                     source="regex",
                     confidence=0.95
+                )
+            )
+
+        # 5b. Secrets assigned inside normal text, e.g. client_secret = "abc123"
+        for match in ASSIGNED_SECRET_PATTERN.finditer(text):
+            value = match.group(2)
+            if self._is_git_hash_or_uuid(value):
+                continue
+            var_name = re.split(r"[:=]", match.group(0), maxsplit=1)[0].strip().lower()
+            findings.append(
+                DetectionFinding(
+                    type="API_KEY" if ("key" in var_name or "token" in var_name) else "PASSWORD",
+                    text=value,
+                    start=match.start(2),
+                    end=match.end(2),
+                    source="regex",
+                    confidence=0.90,
+                    metadata={"variable": var_name},
                 )
             )
 
@@ -266,8 +297,11 @@ class RegexDetector:
                 )
             )
 
-        # 9. Email
+        # 9. Email (skip reserved example/test domains)
         for match in self.email_pattern.finditer(text):
+            domain = match.group(0).rsplit("@", 1)[1].lower()
+            if domain in RESERVED_EMAIL_DOMAINS or domain.endswith(RESERVED_EMAIL_SUFFIXES):
+                continue
             findings.append(
                 DetectionFinding(
                     type="EMAIL",
