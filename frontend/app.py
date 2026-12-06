@@ -30,6 +30,7 @@ from frontend.api import ShieldAPIClient
 from frontend.chat_page import page_chat
 from frontend.eval_page import page_evaluation
 from frontend import ui_boost
+from frontend import ui_cold
 
 # Page configuration
 st.set_page_config(
@@ -42,6 +43,7 @@ st.set_page_config(
 # Inject cybersecurity CSS
 st.markdown(CYBER_CSS, unsafe_allow_html=True)
 ui_boost.inject()
+ui_cold.inject()
 
 # 5 Presets per specification
 PRESET_PROMPTS = {
@@ -75,8 +77,8 @@ def render_sidebar():
 
     page = st.sidebar.radio(
         "Navigation",
-        ["🔍 Analyzer", "💬 Secure Chat", "📊 Dashboard", "🧪 Evaluation", "📜 Audit History", "ℹ️ About"],
-        index=0,
+        ["🏠 Home", "🔍 Analyzer", "💬 Secure Chat", "📊 Dashboard", "🧪 Evaluation", "📜 Audit History", "ℹ️ About"],
+        key="nav_page",
     )
 
     st.sidebar.markdown("---")
@@ -578,9 +580,19 @@ def page_about():
 # =============================================================================
 # MAIN APPLICATION ROUTER
 # =============================================================================
+def page_home():
+    try:
+        stats = ShieldAPIClient.fetch_stats()
+    except Exception:
+        stats = {}
+    ui_cold.home_page(stats)
+
+
 def main():
     selected_page = render_sidebar()
-    if selected_page == "🔍 Analyzer":
+    if selected_page == "🏠 Home":
+        page_home()
+    elif selected_page == "🔍 Analyzer":
         page_analyzer()
     elif selected_page == "💬 Secure Chat":
         page_chat()

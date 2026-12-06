@@ -1,7 +1,7 @@
 # PromptShield evaluation
 
 Dataset: `test_set.csv` (100 prompts)
-Generated: 2026-12-06T15:04:17
+Generated: 2026-12-06T23:11:13
 Rule: Predicted confidential when the decision is REDACT or BLOCK
 
 | Metric | Value |
